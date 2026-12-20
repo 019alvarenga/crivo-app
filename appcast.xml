@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sun, 20 Dec 2026 16:20:26 -0300</pubDate>
-            <sparkle:version>31</sparkle:version>
+            <pubDate>Sun, 20 Dec 2026 16:27:51 -0300</pubDate>
+            <sparkle:version>32</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Histograma ao abrir a foto (tecla H). Sincronizar câmeras: o Crivo acha a mesma cena em câmeras com relógios diferentes e acerta o horário, ou você escolhe a foto do beijo ou do relógio.
+            <description sparkle:format="markdown"><![CDATA[Configurações: passe o mouse no i ao lado de cada opção para ver o que ela faz e quando vale a pena mudar.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-31.dmg" length="4955295" type="application/octet-stream" sparkle:edSignature="M86rOkvWLTRmCsG4ojOiLaC8+/bkdmUPaD/W5aYnytrtUnkQ4k625f4dak1dUfKRjv5X3VXwPK7J6YWlazuNBg=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-32.dmg" length="4979147" type="application/octet-stream" sparkle:edSignature="BgdifWtvPFR3NXqSKlF7SkrIq+Q8nYsCx4fhj1XJgN92Zy828jSfAz5NNSxudOQlxq6Vqqnf2+mWBeKJyLgHBg=="/>
         </item>
     </channel>
 </rss>
