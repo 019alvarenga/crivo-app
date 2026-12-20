@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sun, 20 Dec 2026 17:00:23 -0300</pubDate>
-            <sparkle:version>33</sparkle:version>
+            <pubDate>Sun, 20 Dec 2026 17:19:34 -0300</pubDate>
+            <sparkle:version>35</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Criar catálogo: um catálogo novo do Lightroom, só com as fotos do corte e com a hora das câmeras sincronizada. Pode ser criado sozinho quando a análise terminar. Aviso no Mac ou no iPhone quando a análise terminar.
+            <description sparkle:format="markdown"><![CDATA[Atividade de volta na tela inicial, mostrando o que está rodando agora. Dois trabalhos podem ser analisados ao mesmo tempo (ajustável em Configurações, Importação). Histórico sem linhas repetidas. Teclas de uma letra trocáveis em Configurações, Atalhos. Recalcular foi para os três pontinhos do trabalho.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-33.dmg" length="5082488" type="application/octet-stream" sparkle:edSignature="dc97j9WT8EGBcL1MEdGvZNGWgNqeFHheUWP8PJIyvxf9QzPa23bo6YbuXaxtQRur5bjYPQPfLbea5MzSJMmPBA=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-35.dmg" length="5150868" type="application/octet-stream" sparkle:edSignature="VMehzvKFe3mP43EK+7VlwhPqo14uq/lYHsn/Vg8retiLkGuN2NDoG3FphFIxZ9GILA4rlHrWwt39MiBNnvxhDg=="/>
         </item>
     </channel>
 </rss>

@@ -1,1 +1,0 @@
-Criar catálogo: um catálogo novo do Lightroom, só com as fotos do corte e com a hora das câmeras sincronizada. Pode ser criado sozinho quando a análise terminar. Aviso no Mac ou no iPhone quando a análise terminar.
