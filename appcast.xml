@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Crivo</title>
+        <item>
+            <title>1.1</title>
+            <pubDate>Sun, 20 Dec 2026 01:18:39 -0300</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- O Crivo agora avisa quando sai uma versão nova e se atualiza sozinho, com a sua confirmação.
+- A seleção cobre mais momentos do evento e separa as sequências de cada câmera.
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.1.dmg" length="4269657" type="application/octet-stream" sparkle:edSignature="xa1ONsRaEV59YnK6xUZRh1IwXk97Ie4JopLtvClFMbO7++FVZLv5QCbvx7ub7dqitfgJq83UPvY5iMIylLB0CQ=="/>
+        </item>
+    </channel>
+</rss>
