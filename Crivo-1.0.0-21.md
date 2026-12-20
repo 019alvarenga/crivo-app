@@ -1,0 +1,2 @@
+- O Crivo avisa quando o corte deixa de fora algum momento do evento ou alguma pessoa, e mostra a melhor foto de cada falta.
+- Dá para incluir todas de uma vez ou escolher uma a uma. As estrelas não mudam.

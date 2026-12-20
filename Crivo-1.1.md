@@ -1,2 +1,0 @@
-- O Crivo agora avisa quando sai uma versão nova e se atualiza sozinho, com a sua confirmação.
-- A seleção cobre mais momentos do evento e separa as sequências de cada câmera.
