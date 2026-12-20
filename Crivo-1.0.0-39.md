@@ -1,1 +1,0 @@
-Aprende com o que você faz no catálogo do Lightroom que o Crivo criou (fotos tiradas, acrescentadas, recusadas, exportadas), e com Terminei no Lightroom aprende também a edição. Separar prévia aprende o seu jeito e aceita fotos que você põe nela. Relatório do trabalho por fotógrafo e câmera.

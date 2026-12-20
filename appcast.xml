@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sun, 20 Dec 2026 17:37:47 -0300</pubDate>
-            <sparkle:version>39</sparkle:version>
+            <pubDate>Sun, 20 Dec 2026 17:51:40 -0300</pubDate>
+            <sparkle:version>45</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Aprende com o que você faz no catálogo do Lightroom que o Crivo criou (fotos tiradas, acrescentadas, recusadas, exportadas), e com Terminei no Lightroom aprende também a edição. Separar prévia aprende o seu jeito e aceita fotos que você põe nela. Relatório do trabalho por fotógrafo e câmera.
+            <description sparkle:format="markdown"><![CDATA[Revisão rápida das fotos em dúvida. Comparar duas fotos grandes com zoom junto. Agrupar parecidas. Motivo da nota numa frase. Trabalhos e fotos de referência e peso dos recentes. Backup num HD externo com restauração. Editor externo.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-39.dmg" length="5254852" type="application/octet-stream" sparkle:edSignature="qeVJFyKGD28AKOkmt5K3oWbUqOA2oExYHBZUYYFtnBsWmSbzi6Pb8m8J0DuY4wWYstLv8Ce/ln2bjZPl4mUVAA=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-45.dmg" length="5355390" type="application/octet-stream" sparkle:edSignature="b/Hqhq6nM7HyV64xyRhbUypFTvH387N/DuR30oyfav3iHJGtYJQzUV38Bbd7AS4HnFPFYJu5gdaRALjr5mNDCw=="/>
         </item>
     </channel>
 </rss>
