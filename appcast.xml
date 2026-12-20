@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sun, 20 Dec 2026 15:20:52 -0300</pubDate>
-            <sparkle:version>25</sparkle:version>
+            <pubDate>Sun, 20 Dec 2026 15:27:11 -0300</pubDate>
+            <sparkle:version>26</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Em O que a IA aprendeu, a parte Edição importa RAW com XMP, catálogos do Lightroom e JPEG editado, separados por tipo de evento.
+            <description sparkle:format="markdown"><![CDATA[A parte Edição importa suas fotos editadas e, nos catálogos do Lightroom, separa o seu toque do que já chegou editado pelo Aftershoot ou por um preset.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-25.dmg" length="4621317" type="application/octet-stream" sparkle:edSignature="1kaUSvNdw6yGVCkDbzDKF1h/YUC2utXGiKJmM9n1t8Scrm8XmxHnQX1SJzOQGpHMDBby2ufr9ZRh4spgzCHRAQ=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-26.dmg" length="4637816" type="application/octet-stream" sparkle:edSignature="3Yq3LJEs/1Gewln593AIvqUB3CJN/8jbwg592u3lrEfm1re4v5X/iFU/9xdm/0IYaNeeCIgrsIwjVovmTn2ZAw=="/>
         </item>
     </channel>
 </rss>
