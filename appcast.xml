@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sun, 20 Dec 2026 17:19:34 -0300</pubDate>
-            <sparkle:version>35</sparkle:version>
+            <pubDate>Sun, 20 Dec 2026 17:37:47 -0300</pubDate>
+            <sparkle:version>39</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Atividade de volta na tela inicial, mostrando o que está rodando agora. Dois trabalhos podem ser analisados ao mesmo tempo (ajustável em Configurações, Importação). Histórico sem linhas repetidas. Teclas de uma letra trocáveis em Configurações, Atalhos. Recalcular foi para os três pontinhos do trabalho.
+            <description sparkle:format="markdown"><![CDATA[Aprende com o que você faz no catálogo do Lightroom que o Crivo criou (fotos tiradas, acrescentadas, recusadas, exportadas), e com Terminei no Lightroom aprende também a edição. Separar prévia aprende o seu jeito e aceita fotos que você põe nela. Relatório do trabalho por fotógrafo e câmera.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-35.dmg" length="5150868" type="application/octet-stream" sparkle:edSignature="VMehzvKFe3mP43EK+7VlwhPqo14uq/lYHsn/Vg8retiLkGuN2NDoG3FphFIxZ9GILA4rlHrWwt39MiBNnvxhDg=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-39.dmg" length="5254852" type="application/octet-stream" sparkle:edSignature="qeVJFyKGD28AKOkmt5K3oWbUqOA2oExYHBZUYYFtnBsWmSbzi6Pb8m8J0DuY4wWYstLv8Ce/ln2bjZPl4mUVAA=="/>
         </item>
     </channel>
 </rss>

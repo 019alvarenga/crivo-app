@@ -1,1 +1,0 @@
-Atividade de volta na tela inicial, mostrando o que está rodando agora. Dois trabalhos podem ser analisados ao mesmo tempo (ajustável em Configurações, Importação). Histórico sem linhas repetidas. Teclas de uma letra trocáveis em Configurações, Atalhos. Recalcular foi para os três pontinhos do trabalho.
