@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sun, 20 Dec 2026 15:27:11 -0300</pubDate>
-            <sparkle:version>26</sparkle:version>
+            <pubDate>Sun, 20 Dec 2026 16:01:19 -0300</pubDate>
+            <sparkle:version>30</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[A parte Edição importa suas fotos editadas e, nos catálogos do Lightroom, separa o seu toque do que já chegou editado pelo Aftershoot ou por um preset.
+            <description sparkle:format="markdown"><![CDATA[O Crivo reconhece os momentos que não podem faltar, como o beijo, e sugere a melhor foto de cada um mesmo com nota baixa. Ao criar o trabalho, dá para descrever o evento ou escolher palavras-chave.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-26.dmg" length="4637816" type="application/octet-stream" sparkle:edSignature="3Yq3LJEs/1Gewln593AIvqUB3CJN/8jbwg592u3lrEfm1re4v5X/iFU/9xdm/0IYaNeeCIgrsIwjVovmTn2ZAw=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-30.dmg" length="4820274" type="application/octet-stream" sparkle:edSignature="/Nt14BhL3WO6J2otahUWApjrnqLL1x+OZlc3Rp1tRXHgaiVgQhAIurdmQTPy3+gPCkrHsynH1SJ8tBxNx1Q1BQ=="/>
         </item>
     </channel>
 </rss>
