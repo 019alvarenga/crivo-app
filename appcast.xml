@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Sun, 20 Dec 2026 13:59:35 -0300</pubDate>
-            <sparkle:version>23</sparkle:version>
+            <pubDate>Sun, 20 Dec 2026 14:30:35 -0300</pubDate>
+            <sparkle:version>24</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[As estrelas não têm mais quantidade fixa: cada foto recebe a nota pelo que vale, e a conta muda de evento para evento.
+            <description sparkle:format="markdown"><![CDATA[Recalcular agora fica em um lugar só: no topo do trabalho aberto.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-23.dmg" length="4499424" type="application/octet-stream" sparkle:edSignature="/lcHk4Pn2UxTYTBT3rGTugp4m/3yipXfJYKZV1CXtcV0D+Ki10NGsF2zQtiVl4tDodE4hx4v1FwZXmh39wHDDA=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-24.dmg" length="4499666" type="application/octet-stream" sparkle:edSignature="yjwbiuZinEnb7Yn2tm0E+svVH74Z18rh6bzTFnWrG9D5Tn2twmOA6sEz4OIx4EyC4lkBiKYdiwsQ3DdfE/hfCA=="/>
         </item>
     </channel>
 </rss>
