@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Mon, 21 Dec 2026 02:24:32 -0300</pubDate>
-            <sparkle:version>46</sparkle:version>
+            <pubDate>Mon, 21 Dec 2026 02:32:07 -0300</pubDate>
+            <sparkle:version>47</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Tela inicial em galeria: um cartão por trabalho com a capa das melhores fotos, separados por mês, com busca e filtros. As tiras continuam no botão do canto.
+            <description sparkle:format="markdown"><![CDATA[Avisa quando chega uma atualização: confere ao abrir e de hora em hora, com um aviso na tela inicial.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-46.dmg" length="5428071" type="application/octet-stream" sparkle:edSignature="InB1kaR3qpUNoug8kSR0Cf3/bc8kntYr5aeY8T0V4PLXNtYUUxcT9zY0YjfPYlfZ8zA9EZJ/o0Zz6QjxykuKCQ=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-47.dmg" length="5440143" type="application/octet-stream" sparkle:edSignature="zDcQCz3ax8g66Gj4BNRYvdyWwhbbD2l3Ll77XpDmYXjLC2KSMOnvcF+uqP/vrel79itDJN+J5Hu1eLJU2xKBAA=="/>
         </item>
     </channel>
 </rss>
