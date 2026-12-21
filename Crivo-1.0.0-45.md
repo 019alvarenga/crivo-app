@@ -1,1 +1,0 @@
-Revisão rápida das fotos em dúvida. Comparar duas fotos grandes com zoom junto. Agrupar parecidas. Motivo da nota numa frase. Trabalhos e fotos de referência e peso dos recentes. Backup num HD externo com restauração. Editor externo.
