@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Mon, 21 Dec 2026 02:41:11 -0300</pubDate>
-            <sparkle:version>49</sparkle:version>
+            <pubDate>Mon, 21 Dec 2026 02:49:43 -0300</pubDate>
+            <sparkle:version>50</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Editar trabalho (nome, tipo e descrição). A foto ampliada avisa quando o disco das fotos está desconectado.
+            <description sparkle:format="markdown"><![CDATA[Rostos e foco aparecem por cima da foto, sem tirá-la do centro, e funcionam também com o disco das fotos desconectado (pela miniatura).
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-49.dmg" length="5456222" type="application/octet-stream" sparkle:edSignature="QJffzLSB1n8L/KKi6xqDqb9CzmRrQ5s5SZnRtpj8WmFthx1SGiG9CO/jpl8rRnPwDELjasvLqdDmVu3M9+9cAQ=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-50.dmg" length="5459022" type="application/octet-stream" sparkle:edSignature="BzwJbZm2SEt0AuMEg6LoA4rospRinph/XvTC+fehHqOayzojGa5htj1+cqjc6ZF7tV/6xvqOLhLSUi5+ThW4AA=="/>
         </item>
     </channel>
 </rss>
