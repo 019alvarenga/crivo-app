@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Mon, 21 Dec 2026 03:34:45 -0300</pubDate>
-            <sparkle:version>54</sparkle:version>
+            <pubDate>Wed, 23 Dec 2026 01:02:24 -0300</pubDate>
+            <sparkle:version>55</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Edição automática: ao criar o catálogo, cada foto vai com a edição das fotos suas mais parecidas, no mesmo tipo de evento. Precisa de pelo menos 20 fotos suas editadas.
+            <description sparkle:format="markdown"><![CDATA[Usar outro catálogo deste trabalho: se você fez outro catálogo no Lightroom, o Crivo passa a aprender com ele (só lê, nunca altera).
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-54.dmg" length="5487997" type="application/octet-stream" sparkle:edSignature="2nS4W0Ubfi48eGC7pByNPxDDEHxKH+QphfVhneqKeFTnqfTnhDAjbDe2Fo5aNPhx0fNoZemD2doPwfZHB16sBg=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-55.dmg" length="5499509" type="application/octet-stream" sparkle:edSignature="MWKT2dqH17A/Jwq8X2nw4My+cORjPCQt9h+LCHZWzVKKARqxrbhHT4aYpQhdIInYTmbVtzhOqY/cTrhrWMmlBQ=="/>
         </item>
     </channel>
 </rss>
