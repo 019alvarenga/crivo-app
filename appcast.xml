@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 01:26:58 -0300</pubDate>
-            <sparkle:version>58</sparkle:version>
+            <pubDate>Wed, 23 Dec 2026 01:33:14 -0300</pubDate>
+            <sparkle:version>59</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[A cópia guardada de cada foto que ensina a editar ficou menor: 256 px, uns 15 KB por foto contando o aprendizado.
+            <description sparkle:format="markdown"><![CDATA[Novo botão Analisar catálogo no trabalho: escolha o catálogo em que as fotos foram editadas, por você ou pelo seu editor, e o Crivo aprende a edição e as escolhas de uma vez. Funciona com catálogo que voltou de outro computador.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-58.dmg" length="5525293" type="application/octet-stream" sparkle:edSignature="VUHIQVLAvqKZPDmeDq6JYs77JCkc3LD9xm0LECnolLyrmU3Te2pjiiwjYkqeSLuhfcZp4VqdWOsXM9avKtGjCQ=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-59.dmg" length="5537087" type="application/octet-stream" sparkle:edSignature="aTVV2+F5Uf5EpjRlFtwP0Viwl7Gnu1Fh1OtmnKexnp5SvApX9T6G8epZB6n57kCR0WkB77xDw0LDlgJHqQlPBA=="/>
         </item>
     </channel>
 </rss>

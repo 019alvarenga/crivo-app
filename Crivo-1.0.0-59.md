@@ -1,0 +1,1 @@
+Novo botão Analisar catálogo no trabalho: escolha o catálogo em que as fotos foram editadas, por você ou pelo seu editor, e o Crivo aprende a edição e as escolhas de uma vez. Funciona com catálogo que voltou de outro computador.
