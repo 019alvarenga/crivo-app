@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 02:29:17 -0300</pubDate>
-            <sparkle:version>63</sparkle:version>
+            <pubDate>Wed, 23 Dec 2026 02:36:03 -0300</pubDate>
+            <sparkle:version>64</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Opção Todos no filtro de fotógrafos e na escolha de quem entra no catálogo.
+            <description sparkle:format="markdown"><![CDATA[O ponto de foco agora aparece também nas fotos das câmeras Canon. Quando não dá para mostrar o foco, a foto diz por quê.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-63.dmg" length="5577860" type="application/octet-stream" sparkle:edSignature="POnsRmLASG/UVzgbonv38d9tyQZl4uegKfRxZGJVM5kn9skB2r0MCAzkh+8KJ1sOTd7w9+RFhRKKYP6kTVgKBw=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-64.dmg" length="5586052" type="application/octet-stream" sparkle:edSignature="udaSlze7jIOXzJp5HOdYR072LBsTGAio1l08vclHl/IZ8sXhJXKmsjs7EcfbuGzujQbi9tSIli4Dka71lVdpAA=="/>
         </item>
     </channel>
 </rss>
