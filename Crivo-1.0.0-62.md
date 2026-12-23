@@ -1,1 +1,0 @@
-Nas fotos do corte, um aviso pequeno mostra olhos fechados ou foto que pode estar tremida, sem mudar a nota. Com o reconhecimento de momentos ligado, cada cena ganha o nome do momento, como Cerimônia · Votos.

@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 02:03:45 -0300</pubDate>
-            <sparkle:version>62</sparkle:version>
+            <pubDate>Wed, 23 Dec 2026 02:29:17 -0300</pubDate>
+            <sparkle:version>63</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Nas fotos do corte, um aviso pequeno mostra olhos fechados ou foto que pode estar tremida, sem mudar a nota. Com o reconhecimento de momentos ligado, cada cena ganha o nome do momento, como Cerimônia · Votos.
+            <description sparkle:format="markdown"><![CDATA[Opção Todos no filtro de fotógrafos e na escolha de quem entra no catálogo.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-62.dmg" length="5574572" type="application/octet-stream" sparkle:edSignature="XVoPNWDzhhFokc/NxS7fdkU8kJdq799JMBzYJkyi+mQCk3AI/ahzt+fryqpBuwUH/k8H00b44IeZGee7w7FqCg=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-63.dmg" length="5577860" type="application/octet-stream" sparkle:edSignature="POnsRmLASG/UVzgbonv38d9tyQZl4uegKfRxZGJVM5kn9skB2r0MCAzkh+8KJ1sOTd7w9+RFhRKKYP6kTVgKBw=="/>
         </item>
     </channel>
 </rss>
