@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 15:47:08 -0300</pubDate>
-            <sparkle:version>70</sparkle:version>
+            <pubDate>Wed, 23 Dec 2026 17:31:05 -0300</pubDate>
+            <sparkle:version>72</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[As setas do teclado agora andam dentro de um grupo de parecidas, na comparação e na foto ampliada.
+            <description sparkle:format="markdown"><![CDATA[Catálogo com correção básica de luz quando a IA ainda não conhece sua edição. Catálogo mais rápido. Trocar de filtro mantém o lugar. X passa para a próxima. Fechar a comparação volta para onde você estava. Braço cortado pesa na melhor do grupo. Grupos mostram quantas vão (3 de 5) e a opção Só a melhor de cada grupo. Botão direito: girar, abrir com, mostrar no Finder.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-70.dmg" length="5622000" type="application/octet-stream" sparkle:edSignature="vdnsuJaw2nnuysDmTHlcLe4jLS14pIlr8omA0MqrrDNXwrm60Mj0nk1pYFbumvKhj99XOkiACMtUBbeI1fmkAg=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-72.dmg" length="5672192" type="application/octet-stream" sparkle:edSignature="hOHDnQBH50NhxzQA/UZd/ZwF39iSvzv+6+THUO7D1/too8RLgpm24msAC8NgE0kso24R0qlq98yfiqfoYV8yBw=="/>
         </item>
     </channel>
 </rss>
