@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 19:35:02 -0300</pubDate>
-            <sparkle:version>77</sparkle:version>
+            <pubDate>Wed, 23 Dec 2026 20:21:39 -0300</pubDate>
+            <sparkle:version>80</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Catálogo de um editor: o que ele exportou, recusou ou tirou fica guardado à parte e não muda o seu gosto de seleção nem as notas do trabalho.
+            <description sparkle:format="markdown"><![CDATA[Fotos da mesma luz chegam com o mesmo branco e a mesma exposição. Editar este catálogo refaz só as fotos que você ainda não mexeu.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-77.dmg" length="5701339" type="application/octet-stream" sparkle:edSignature="JVydVMCwDoTwnnrOb3cPIPB1XnQG6kjgooMkdKG3NOxhjgB0IF3CCgcs0yQOHIMryA/D8bDySLvvbyY6k1bNCw=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-80.dmg" length="5785709" type="application/octet-stream" sparkle:edSignature="L7c0r44hCKdXy1RwbMlr6s9TbZQE+iRH0a015PUz2Ehg3S+Gs8lFckzju7W0aQvI0Fwguk4EJfRu/cDq5/63CA=="/>
         </item>
     </channel>
 </rss>
