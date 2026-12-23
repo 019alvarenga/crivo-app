@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 18:01:37 -0300</pubDate>
-            <sparkle:version>74</sparkle:version>
+            <pubDate>Wed, 23 Dec 2026 19:20:55 -0300</pubDate>
+            <sparkle:version>75</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Revisão geral: o Crivo guarda uma cópia do banco antes de cada atualização, ler o catálogo do Lightroom não trava mais a tela, grupos mais leves em trabalhos grandes e o plugin fica seguro ao retomar um catálogo.
+            <description sparkle:format="markdown"><![CDATA[Editar este catálogo: aplica a edição do Crivo no catálogo que já existe, só nas fotos que ficaram nele, sem ajuste e não recusadas. A seleção feita no Lightroom continua igual, e uma cópia do catálogo fica guardada antes.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-74.dmg" length="5681357" type="application/octet-stream" sparkle:edSignature="q/qB5ULLpcDQ6oTs67fgQDTrUfssGVU5ZDkZBnNq6LIOaV7F2Q/+evhpt8vioHPlhI9Cgc8rs0tIwHgAlFdwCw=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-75.dmg" length="5703363" type="application/octet-stream" sparkle:edSignature="nEKaNnYlH60Dhw7CCilarZZpk7YPLl8t7Qpd7FWnj3Vr/f/GmK3o8bpgA4bbKqUhvyJhnJCj4Cvgaof5I0ErCg=="/>
         </item>
     </channel>
 </rss>

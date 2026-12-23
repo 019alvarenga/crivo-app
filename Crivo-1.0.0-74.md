@@ -1,1 +1,0 @@
-Revisão geral: o Crivo guarda uma cópia do banco antes de cada atualização, ler o catálogo do Lightroom não trava mais a tela, grupos mais leves em trabalhos grandes e o plugin fica seguro ao retomar um catálogo.
