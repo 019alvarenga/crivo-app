@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 01:43:54 -0300</pubDate>
-            <sparkle:version>60</sparkle:version>
+            <pubDate>Wed, 23 Dec 2026 01:56:14 -0300</pubDate>
+            <sparkle:version>61</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Fotos exportadas do Lightroom ou do Photoshop deixam de entrar como foto do trabalho. Cada pasta dentro do trabalho é um fotógrafo (Rodrigo 1 e Rodrigo 2 contam como Rodrigo): filtro na seleção, escolha de quem entra no catálogo e mais ou menos fotos de cada um na prévia.
+            <description sparkle:format="markdown"><![CDATA[A edição automática acerta melhor a temperatura de cor de um trabalho para outro.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-60.dmg" length="5558888" type="application/octet-stream" sparkle:edSignature="J60wvzmm6C70cvFIUI1xMCo9LM0kqdTUxlZ4Nxzkfu5i3WNDi+8y/TBbA7DLG3+kDUzFzQ70gFaPUQzcdctVCg=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-61.dmg" length="5563827" type="application/octet-stream" sparkle:edSignature="fLzPpF6W+pW4wNLh60Kb7gNj9/6yZceJ6kMnuhyN12hu+VCXPCJfeTvuFipcu8MqmYcDN7ZtlTd82/IhG881DQ=="/>
         </item>
     </channel>
 </rss>

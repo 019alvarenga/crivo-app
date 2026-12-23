@@ -1,1 +1,0 @@
-Fotos exportadas do Lightroom ou do Photoshop deixam de entrar como foto do trabalho. Cada pasta dentro do trabalho é um fotógrafo (Rodrigo 1 e Rodrigo 2 contam como Rodrigo): filtro na seleção, escolha de quem entra no catálogo e mais ou menos fotos de cada um na prévia.
