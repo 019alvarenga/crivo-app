@@ -1,1 +1,0 @@
-Editar este catálogo: aplica a edição do Crivo no catálogo que já existe, só nas fotos que ficaram nele, sem ajuste e não recusadas. A seleção feita no Lightroom continua igual, e uma cópia do catálogo fica guardada antes.
