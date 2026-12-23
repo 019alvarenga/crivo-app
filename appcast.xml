@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 01:02:24 -0300</pubDate>
-            <sparkle:version>55</sparkle:version>
+            <pubDate>Wed, 23 Dec 2026 01:13:32 -0300</pubDate>
+            <sparkle:version>56</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Usar outro catálogo deste trabalho: se você fez outro catálogo no Lightroom, o Crivo passa a aprender com ele (só lê, nunca altera).
+            <description sparkle:format="markdown"><![CDATA[Pastas na seleção: filtre por pasta (em geral, um fotógrafo por pasta) e veja de que pasta é cada foto.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-55.dmg" length="5499509" type="application/octet-stream" sparkle:edSignature="MWKT2dqH17A/Jwq8X2nw4My+cORjPCQt9h+LCHZWzVKKARqxrbhHT4aYpQhdIInYTmbVtzhOqY/cTrhrWMmlBQ=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-56.dmg" length="5522069" type="application/octet-stream" sparkle:edSignature="rcpbHzrHa3tSwPMLvz+ibhD/zj2VdAjft9SjWmqupCm4VJGpJGXEqBCY41pr+1TdrXHXaNAZcOXMMMJ+f5fkBA=="/>
         </item>
     </channel>
 </rss>
