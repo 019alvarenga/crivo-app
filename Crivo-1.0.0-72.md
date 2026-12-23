@@ -1,1 +1,0 @@
-Catálogo com correção básica de luz quando a IA ainda não conhece sua edição. Catálogo mais rápido. Trocar de filtro mantém o lugar. X passa para a próxima. Fechar a comparação volta para onde você estava. Braço cortado pesa na melhor do grupo. Grupos mostram quantas vão (3 de 5) e a opção Só a melhor de cada grupo. Botão direito: girar, abrir com, mostrar no Finder.
