@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 15:21:53 -0300</pubDate>
-            <sparkle:version>66</sparkle:version>
+            <pubDate>Wed, 23 Dec 2026 15:36:17 -0300</pubDate>
+            <sparkle:version>69</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Agrupar parecidas agora junta só as fotos de um mesmo aperto do botão. Se alguém muda o olhar, vira outra foto. Suas notas, P, X e o corte não mudam.
+            <description sparkle:format="markdown"><![CDATA[Agrupar parecidas: junta fotos com até 3 segundos, mesma pose e mesmo enquadramento. Separa quando a pose ou o olhar muda. Notas, P, X e o corte não mudam.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-66.dmg" length="5620570" type="application/octet-stream" sparkle:edSignature="V34MH8Lu5MbbsBRlWLoI+647l08yAWqZYMiOQ94FjwQs2qPuHsz2PJ/8drCVOcoHt15wZ2nVCPYaAoJVagRIBg=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-69.dmg" length="5622782" type="application/octet-stream" sparkle:edSignature="RMTcp9UyKpfEssxyXeHDlBWcZhXojxxJM7SKgqeZOcdD0stcb+nt8kHTkwb1VJaEDPNUfbLSuvTEKf0nXeMcCw=="/>
         </item>
     </channel>
 </rss>
