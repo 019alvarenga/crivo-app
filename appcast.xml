@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 24 Dec 2026 02:58:01 -0300</pubDate>
-            <sparkle:version>83</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 03:07:58 -0300</pubDate>
+            <sparkle:version>84</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Crivo em três passos: Selecionar, Editar e Aprender no topo do trabalho, com um botão principal em cada. Configurações arrumadas pela mesma ordem.
+            <description sparkle:format="markdown"><![CDATA[Cada passo tem a sua tela. Editar mostra o que o Crivo preparou e que a edição final é no Lightroom; Aprender mostra o que a IA já aprendeu e o que falta. Os passos ficam parados no centro do topo.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-83.dmg" length="5817933" type="application/octet-stream" sparkle:edSignature="M7yjdwOTB24LjTJovFvIj+7rDp4mCGuqcFKkv+Ls99IK501yTXsyZ/hgwitf5yoLhtwdnyyAYp4aPZnGRVLlBw=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-84.dmg" length="5842225" type="application/octet-stream" sparkle:edSignature="OFWnkce6H3Qlq/Fj47/mvQf1Nd0QTRUoktwlYEQPversAVxIhmvNi2RncTIo2mZeOlO5laDkNnA2gX5Nm2dHCQ=="/>
         </item>
     </channel>
 </rss>
