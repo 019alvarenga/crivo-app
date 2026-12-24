@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 24 Dec 2026 02:33:06 -0300</pubDate>
-            <sparkle:version>82</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 02:58:01 -0300</pubDate>
+            <sparkle:version>83</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[O contador de parecidas na galeria só mostra o número; não abre mais a comparação.
+            <description sparkle:format="markdown"><![CDATA[Crivo em três passos: Selecionar, Editar e Aprender no topo do trabalho, com um botão principal em cada. Configurações arrumadas pela mesma ordem.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-82.dmg" length="5797114" type="application/octet-stream" sparkle:edSignature="ng9JMs0lFo2jl8hAsyEzP85D22lC7iwAp4vr3b4WsuZNuKKX6p/i50IXJ1fGR0TA14Utm7k2doKbAShongUqAA=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-83.dmg" length="5817933" type="application/octet-stream" sparkle:edSignature="M7yjdwOTB24LjTJovFvIj+7rDp4mCGuqcFKkv+Ls99IK501yTXsyZ/hgwitf5yoLhtwdnyyAYp4aPZnGRVLlBw=="/>
         </item>
     </channel>
 </rss>
