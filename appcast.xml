@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 24 Dec 2026 04:33:28 -0300</pubDate>
-            <sparkle:version>92</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 04:50:01 -0300</pubDate>
+            <sparkle:version>93</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[O filtro de estrelas ficou igual ao do Lightroom: o sinal e as cinco estrelas direto na barra, com as cores ao lado.
+            <description sparkle:format="markdown"><![CDATA[Mais fácil de entender: o número de fotos só informa, o gráfico fica recolhido com uma frase, e a tela inicial mostra em que pé está cada trabalho.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-92.dmg" length="5884048" type="application/octet-stream" sparkle:edSignature="SAK9YT7c4szCQKnS1rUDhV6tp49O9Oi9oAN0XGPpIZP+3tX6ryMA1l/L+XD4Klpkuboei5kN+RBwu5Ezw6LaAg=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-93.dmg" length="5887077" type="application/octet-stream" sparkle:edSignature="DLeloL/tQlq/s7PuPRAe1vM970JFW4u+YmnsP8srs7UvWM7IvBBu5PhL+4a/gpdVFsnMKmquTsLAFe/ZSx6UCw=="/>
         </item>
     </channel>
 </rss>
