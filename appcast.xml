@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 24 Dec 2026 15:55:27 -0300</pubDate>
-            <sparkle:version>103</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 16:27:01 -0300</pubDate>
+            <sparkle:version>104</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[O Crivo não usa mais a Transformação do Lightroom: ela mudava a ótica das fotos.
+            <description sparkle:format="markdown"><![CDATA[O Crivo acerta o branco de cada foto como o conta-gotas do Lightroom, foto a foto.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-103.dmg" length="5870214" type="application/octet-stream" sparkle:edSignature="imk75nNakXYXIhePWZhgO/jSPKzpuIBGcsmTUL6rgAVT+qMOZtS1XKXBoM1Zc+7J5qoTZxleJ3O+NUy1imObDw=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-104.dmg" length="5887029" type="application/octet-stream" sparkle:edSignature="qW7bXamzmvGM+j/mMIIelpGO/iWkdzzorkSAtNzdOJ4XxFXS1uVPEN2KatN4dyNelHk0ivkfP5SCICgPEz8CCQ=="/>
         </item>
     </channel>
 </rss>
