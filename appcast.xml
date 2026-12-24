@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 24 Dec 2026 05:04:17 -0300</pubDate>
-            <sparkle:version>95</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 05:06:53 -0300</pubDate>
+            <sparkle:version>96</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Na dúvida agora só filtra a galeria. Ao agrupar as parecidas, uma frase explica o que aparece na tela.
+            <description sparkle:format="markdown"><![CDATA[Ao agrupar as parecidas, o topo diz só Fotos parecidas agrupadas; a dica da etiqueta explica o 1 de 2.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-95.dmg" length="5893463" type="application/octet-stream" sparkle:edSignature="9Tngzzi31+iLgE8+h4KpO+vN5zCnSzm6RRb6l3m4lTt4CELAW/5La+FkWsFjv+r19P2mFDCwXYwFXAJDYDJmCA=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-96.dmg" length="5893160" type="application/octet-stream" sparkle:edSignature="VX9C7w90A1KU4fv5KvSL8o2na+iamC9MhL9+i8+8V15TzzWx1xzWQsXXmm1P/svvZVRY1SEQBEVASGNOl/v/Cg=="/>
         </item>
     </channel>
 </rss>
