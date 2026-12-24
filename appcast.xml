@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 24 Dec 2026 05:12:40 -0300</pubDate>
-            <sparkle:version>97</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 05:17:32 -0300</pubDate>
+            <sparkle:version>98</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Clicar no gráfico não muda mais a nota mínima sem querer: só a etiqueta seleção arrasta a linha.
+            <description sparkle:format="markdown"><![CDATA[As estrelas ficam só no filtro de baixo. O topo só mostra quantas fotos estão selecionadas; a nota mínima de cada trabalho fica nos três pontinhos.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-97.dmg" length="5892320" type="application/octet-stream" sparkle:edSignature="A4g1qyFx5Nw7ph6PMwV8nk9Ps3VA24bFMJSC47/pzlKLjgl497TVvx7WimpHZ+VO7VNI/+JS7bJW6UBNRKluAg=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-98.dmg" length="5823623" type="application/octet-stream" sparkle:edSignature="0Gvy3Ql+K0udnzOKUCOYtsVwWF0qRRIENIucFF2Ucy8e73AwqQq5auJp3sAe7izrzBHGfH2X7EIru7IdQtE1DQ=="/>
         </item>
     </channel>
 </rss>
