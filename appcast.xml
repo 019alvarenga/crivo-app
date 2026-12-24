@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 20:27:28 -0300</pubDate>
-            <sparkle:version>81</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 02:33:06 -0300</pubDate>
+            <sparkle:version>82</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[O catálogo novo já chega com o branco igualado entre fotos da mesma luz.
+            <description sparkle:format="markdown"><![CDATA[O contador de parecidas na galeria só mostra o número; não abre mais a comparação.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-81.dmg" length="5805188" type="application/octet-stream" sparkle:edSignature="zR2+wnOVYqrIQTJEceKoX65coI3SLO8HY8wkFPiW4c/SLvaqsbYGyIttR5/zxryGcgaecU+RSvlUmDq27n8DCw=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-82.dmg" length="5797114" type="application/octet-stream" sparkle:edSignature="ng9JMs0lFo2jl8hAsyEzP85D22lC7iwAp4vr3b4WsuZNuKKX6p/i50IXJ1fGR0TA14Utm7k2doKbAShongUqAA=="/>
         </item>
     </channel>
 </rss>
