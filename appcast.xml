@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 24 Dec 2026 05:32:56 -0300</pubDate>
-            <sparkle:version>100</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 10:45:08 -0300</pubDate>
+            <sparkle:version>101</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[A linha do tempo com os horários voltou, só para navegar. Ao criar um trabalho, o Crivo pergunta a partir de quantas estrelas selecionar.
+            <description sparkle:format="markdown"><![CDATA[Ao criar um trabalho, você escolhe a partir de quantas estrelas selecionar; nada vem marcado.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-100.dmg" length="5859294" type="application/octet-stream" sparkle:edSignature="Q4SeoFjy9r+eOYKJQJRwoorA4aK3WLlP+Sghp+JZQ/X6eWWYpxOucazDZlKBpqTc1x1eLUZZpc5zoHN6O3rPDw=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-101.dmg" length="5850873" type="application/octet-stream" sparkle:edSignature="GwciyOm0ppm2E7g51qObUcJd9pnwVzZxBhsixU3ViXFiB1C1ZtlM0WYB3+8w6oMDSacZDmsagP7vOn9ZN+QzCA=="/>
         </item>
     </channel>
 </rss>
