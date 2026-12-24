@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 24 Dec 2026 10:54:19 -0300</pubDate>
-            <sparkle:version>102</sparkle:version>
+            <pubDate>Thu, 24 Dec 2026 15:55:27 -0300</pubDate>
+            <sparkle:version>103</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Com o SSD desligado, Editar diz em que disco está o catálogo e mostra o histórico de catálogos do trabalho.
+            <description sparkle:format="markdown"><![CDATA[O Crivo não usa mais a Transformação do Lightroom: ela mudava a ótica das fotos.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-102.dmg" length="5870536" type="application/octet-stream" sparkle:edSignature="0js2os77U/6/jhKFoJnmPxSMFUXd0ILHuGm/ilLCnD0dkPSSDXPDbvOAj/1/pLgks3vVJJAdzjg6Ov+qMA3QCQ=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-103.dmg" length="5870214" type="application/octet-stream" sparkle:edSignature="imk75nNakXYXIhePWZhgO/jSPKzpuIBGcsmTUL6rgAVT+qMOZtS1XKXBoM1Zc+7J5qoTZxleJ3O+NUy1imObDw=="/>
         </item>
     </channel>
 </rss>
