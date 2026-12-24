@@ -1,1 +1,0 @@
-O Crivo endireita as fotos que saíram um pouco tortas, com o nivelamento do próprio Lightroom. Inclinação forte, que costuma ser de propósito, fica como está. Dá para desligar em Configurações > Edição.
