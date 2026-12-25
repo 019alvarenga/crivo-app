@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Fri, 25 Dec 2026 00:25:21 -0300</pubDate>
-            <sparkle:version>108</sparkle:version>
+            <pubDate>Fri, 25 Dec 2026 10:19:03 -0300</pubDate>
+            <sparkle:version>110</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Na edição, quando o catálogo está num disco desconectado ou sumiu, dá para criar um catálogo novo sem mexer no antigo.
+            <description sparkle:format="markdown"><![CDATA[Edição foto por foto: o Crivo mede a luz de cada foto e decide contraste, pretos, brancos, realces e sombras dela. O branco segue o seu tom, aprendido das fotos que você acertou à mão.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-108.dmg" length="5926228" type="application/octet-stream" sparkle:edSignature="JZjAP59k7rbirC+LD6mR0Ayn4rBrhLYhLovK9rMpyGJSE04yY2EWk2IMsn7Vd5PlazqvvCFZ1e6oAPHASpI/CA=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-110.dmg" length="5944197" type="application/octet-stream" sparkle:edSignature="m/X45CwRCTsQ23dnEWDMPasDvrCXx8Q/m7nj7L+fQHhlWXS9BBhIanGppyqnKkM7Vvg1CKo1yOpkPWum4prUDw=="/>
         </item>
     </channel>
 </rss>
