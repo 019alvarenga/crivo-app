@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 24 Dec 2026 16:42:25 -0300</pubDate>
-            <sparkle:version>105</sparkle:version>
+            <pubDate>Fri, 25 Dec 2026 00:11:34 -0300</pubDate>
+            <sparkle:version>107</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Volta ao branco da câmera, igualado entre fotos vizinhas, enquanto o branco novo é testado.
+            <description sparkle:format="markdown"><![CDATA[Nova aba Prévia em O que a IA aprendeu: ensine o jeito de prévia com uma pasta de JPGs que você já entregou.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-105.dmg" length="5870235" type="application/octet-stream" sparkle:edSignature="2NnKEbc0jrFfQ9Qlm0ONmsiMOYGaddmIgSr/Bg0bWKEE08nH7BC5p71UHfwlFsGOWTk7Agt9MckHuMAIWHvMAg=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-107.dmg" length="5924518" type="application/octet-stream" sparkle:edSignature="tP57mwYcax0ZDA4+A33VeU8KKo0ficHkAkvo+vSXLY120uQwAYcx9w0su5rMhueDbe49dT5LPEf9/brv0lTGBg=="/>
         </item>
     </channel>
 </rss>
