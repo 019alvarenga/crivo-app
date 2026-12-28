@@ -1,1 +1,0 @@
-O Crivo agora aprende e aplica também as cores: misturador de cores, gradação, calibração e curva paramétrica, foto por foto. E dá para apagar um trabalho pelo menu, sem mexer nas fotos nem no catálogo.
