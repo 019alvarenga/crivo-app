@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Fri, 25 Dec 2026 10:26:24 -0300</pubDate>
-            <sparkle:version>111</sparkle:version>
+            <pubDate>Mon, 28 Dec 2026 11:30:45 -0300</pubDate>
+            <sparkle:version>112</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Aprender: o botão Aprender com a minha edição mostra que está lendo o catálogo e o passo fica marcado quando termina.
+            <description sparkle:format="markdown"><![CDATA[O Crivo agora aprende e aplica também as cores: misturador de cores, gradação, calibração e curva paramétrica, foto por foto. E dá para apagar um trabalho pelo menu, sem mexer nas fotos nem no catálogo.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-111.dmg" length="5946103" type="application/octet-stream" sparkle:edSignature="Vuia1Dqrcl5tbzl1F34cD84tOiVB3PfLW97MNLIzA4Enn3vDMxCkXyuexQHQrfWM5Pppf/xCLVJJTbnEI1KzAQ=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-112.dmg" length="5949306" type="application/octet-stream" sparkle:edSignature="cla8kvzQb+33DiQRCkkm0myaOUXtlFCxbU4rMANyU6osN4WzeWOuuBgj/oRfg+XAQJDrp+vdWRpLm54TCkhVDg=="/>
         </item>
     </channel>
 </rss>
