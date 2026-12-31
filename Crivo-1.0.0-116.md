@@ -1,0 +1,1 @@
+Em O que a IA aprendeu, o botão ao lado dos tipos de evento exporta o que a IA aprendeu num deles (seleção, edição e prévias) para um arquivo, e importa esse arquivo no Crivo de outro Mac, somando ao que ele já sabe.

@@ -1,1 +1,0 @@
-Depois do catálogo, Selecionar mostra a seleção que foi para ele, sem as que você tirou no Lightroom. Se chegar outro cartão, o botão Mandar as novas para o catálogo põe só as fotos novas escolhidas, já editadas, no catálogo que já existe, sem mexer nas que você editou.

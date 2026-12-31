@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 31 Dec 2026 14:04:10 -0300</pubDate>
-            <sparkle:version>115</sparkle:version>
+            <pubDate>Thu, 31 Dec 2026 14:09:56 -0300</pubDate>
+            <sparkle:version>116</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Depois do catálogo, Selecionar mostra a seleção que foi para ele, sem as que você tirou no Lightroom. Se chegar outro cartão, o botão Mandar as novas para o catálogo põe só as fotos novas escolhidas, já editadas, no catálogo que já existe, sem mexer nas que você editou.
+            <description sparkle:format="markdown"><![CDATA[Em O que a IA aprendeu, o botão ao lado dos tipos de evento exporta o que a IA aprendeu num deles (seleção, edição e prévias) para um arquivo, e importa esse arquivo no Crivo de outro Mac, somando ao que ele já sabe.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-115.dmg" length="5979735" type="application/octet-stream" sparkle:edSignature="NDJ+BmMSjhen0WF6mVnNUe4CBtOjeEpQZll87dhnnAPOBEX3BO4+NcDSEJer6PVjHoNQCwY2Szg2x0VzBTwRBQ=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-116.dmg" length="6006002" type="application/octet-stream" sparkle:edSignature="KT8jk+AJrPvDhheZzaikbbYhTptQHwyQZC4JZZm+YBAoiCuxSfHIYFD6D+h2V7hYI6fPNfJ3s2InxxTm4erMBg=="/>
         </item>
     </channel>
 </rss>
