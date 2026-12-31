@@ -4,14 +4,14 @@
         <title>Crivo</title>
         <item>
             <title>1.0.0</title>
-            <pubDate>Thu, 31 Dec 2026 13:56:18 -0300</pubDate>
-            <sparkle:version>114</sparkle:version>
+            <pubDate>Thu, 31 Dec 2026 14:04:10 -0300</pubDate>
+            <sparkle:version>115</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[O Crivo aprende e aplica o Brilho do painel Efeitos inteiro (intensidade, estilo, intervalo, expansão e calor), e também as edições feitas em cópias virtuais.
+            <description sparkle:format="markdown"><![CDATA[Depois do catálogo, Selecionar mostra a seleção que foi para ele, sem as que você tirou no Lightroom. Se chegar outro cartão, o botão Mandar as novas para o catálogo põe só as fotos novas escolhidas, já editadas, no catálogo que já existe, sem mexer nas que você editou.
 ]]></description>
-            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-114.dmg" length="5963593" type="application/octet-stream" sparkle:edSignature="lZYwg2Rpm7wkJP42YQQChXPdSXAp/Vyvwl46zKZd5cann823cFBCkpQoml1npGw8wMK2Rw8jbKSj7TnsRMoiAw=="/>
+            <enclosure url="https://raw.githubusercontent.com/019alvarenga/crivo-app/main/Crivo-1.0.0-115.dmg" length="5979735" type="application/octet-stream" sparkle:edSignature="NDJ+BmMSjhen0WF6mVnNUe4CBtOjeEpQZll87dhnnAPOBEX3BO4+NcDSEJer6PVjHoNQCwY2Szg2x0VzBTwRBQ=="/>
         </item>
     </channel>
 </rss>
